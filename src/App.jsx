@@ -1,11 +1,11 @@
-import CheckPrint from "./react-practice-components/CheckPrint"
-import UserSearch from "./react-practice-components/UserSearch"
+import ExhaleLandingTwo from "./components/ExhaleLandingTwo"
+import Gallery from "./components/Gallery"
 
 
 function App() {
   return (
     <>
-      <CheckPrint />
+      <ExhaleLandingTwo />
     </>
   )
 }
